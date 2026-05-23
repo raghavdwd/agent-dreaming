@@ -1,0 +1,21 @@
+{
+  "name": "agent-dreaming",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "bun build index.ts --outdir dist --format esm --target node18 --minify",
+    "prepublishOnly": "bun run build",
+    "dev": "bun run --watch index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "bullmq": "^5.77.1",
+    "ioredis": "^5.10.1",
+    "openai": "^6.39.0"
+  }
+}
